@@ -137,3 +137,8 @@ To extend the application:
 - customtkinter
 - numpy 
 - matplotlib
+
+- ## License
+
+- This project is provided for educational purposes as part of a university coursework assignment.
+- 
